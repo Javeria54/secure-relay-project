@@ -1,0 +1,5 @@
+*.pem
+audit.log
+__pycache__/
+.venv/
+*:Zone.Identifier
